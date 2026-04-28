@@ -1,0 +1,87 @@
+/* ========= DESKTOP: 1024px en adelante ========= */
+@media (min-width: 1024px) {
+  .hero-content h1 {
+    font-size: 60px;
+  }
+}
+
+/* ========= TABLET: 768px a 1023px ========= */
+@media (max-width: 1023px) {
+  section {
+    padding: 60px 5%;
+  }
+
+  header {
+    padding: 20px 5%;
+  }
+
+  .hero-content h1 {
+    font-size: 48px;
+  }
+
+  /* Grid de zonas pasa de 5 a 3 columnas */
+  .zonas-grid {
+    grid-template-columns: repeat(3, 1fr);
+  }
+
+  /* Galería pasa de 3 a 2 columnas */
+  .galeria-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  /* Footer pasa de 4 a 2 columnas */
+  .footer-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+/* ========= MÓVIL: 767px hacia abajo ========= */
+@media (max-width: 767px) {
+  section {
+    padding: 50px 20px;
+  }
+
+  h2 {
+    font-size: 24px;
+    margin-bottom: 30px;
+  }
+
+  /* HEADER + MENÚ HAMBURGUESA */
+  header {
+    padding: 15px 20px;
+  }
+
+  .logo {
+    font-size: 18px;
+  }
+
+  .links {
+    display: none; /* Se controla con JS */
+  }
+
+  .btn-cta {
+    display: none; /* Oculto en móvil para ahorrar espacio */
+  }
+
+  /* HERO */
+  .hero {
+    height: 80vh;
+    text-align: center;
+    justify-content: center;
+  }
+
+  .hero-content h1 {
+    font-size: 36px;
+    line-height: 1.2;
+  }
+
+  .subtitulo {
+    font-size: 16px;
+  }
+
+  /* TABLA FECHAS: Se vuelve scrolleable */
+  .fechas {
+    overflow-x: auto;
+  }
+
+ 
