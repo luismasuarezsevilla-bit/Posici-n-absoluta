@@ -1,0 +1,36 @@
+.hero {
+  position: relative; /* Esto es clave: el padre debe ser relative */
+  height: 90vh;
+  display: flex;
+  align-items: center;
+  padding: 0 10%;
+  overflow: hidden; /* Por si la imagen se sale */
+}
+
+.hero-bg {
+  position: absolute; /* La imagen se sale del flujo normal */
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover; /* Cubre todo sin deformarse */
+  z-index: -1; /* La manda detrás del texto */
+}
+
+.hero-content {
+  position: relative; /* Para que quede encima de la imagen */
+  z-index: 1;
+  color: #fff;
+}
+
+/* Oscurecer imagen para que se lea el texto */
+.hero::after {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0, 0, 0, 0.5); /* Overlay negro 50% */
+  z-index: 0;
+}
